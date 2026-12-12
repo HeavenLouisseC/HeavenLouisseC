@@ -1,16 +1,28 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<!-- HERO BANNER -->
+<!-- HERO BANNER -->
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B192C,50:075985,100:06B6D4&text=HEAVEN%20LOUISSE&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Computer%20Engineering&descSize=16&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:0B192C,50:075985,100:06B6D4\&text=HEAVEN%20LOUISSE\&fontSize=43\&fontColor=FFFFFF\&fontAlignY=38\&desc=Software%20Developer%20%7C%20Computer%20Engineering\&descSize=16\&descAlignY=58\&animation=fadeIn)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B192C,50:075985,100:06B6D4&text=HEAVEN%20LOUISSE&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Computer%20Engineering&descSize=16&descAlignY=58&animation=fadeIn" />
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)"> \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=55&lines=Turning+ideas+into+working+software.;Engineering+full-stack+digital+experiences.;Building+systems+from+database+to+deployment.;Exploring+automation%2C+AI%2C+and+embedded+systems](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=16\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&height=55\&lines=Turning+ideas+into+working+software.;Engineering+full-stack+digital+experiences.;Building+systems+from+database+to+deployment.;Exploring+automation%2C+AI%2C+and+embedded+systems)." alt="Typing SVG" /> \</a>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=55&lines=Turning+ideas+into+working+software.;Engineering+full-stack+digital+experiences.;Building+systems+from+database+to+deployment.;Exploring+automation%2C+AI%2C+and+embedded+systems." alt="Typing SVG" />
+</a>
 
-\<p>   \<a href="mailto\:heavenlouisse123\@gmail.com">     \<img src="[https://img.shields.io/badge/EMAIL-0B192C?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-0B192C?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/heaven-louisse-al-ajlan-1775ba419](https://www.linkedin.com/in/heaven-louisse-al-ajlan-1775ba419)">     \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/HeavenLouisseC](https://github.com/HeavenLouisseC)">     \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p>
+  <a href="mailto:heavenlouisse123@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-0B192C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/heaven-louisse-al-ajlan-1775ba419">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/HeavenLouisseC">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-\<img src="[https://komarev.com/ghpvc/?username=HeavenLouisseC&style=flat-square&color=0891B2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=HeavenLouisseC\&style=flat-square\&color=0891B2\&label=PROFILE+VIEWS)" />
+<img src="https://komarev.com/ghpvc/?username=HeavenLouisseC&style=flat-square&color=0891B2&label=PROFILE+VIEWS" alt="Profile views" />
 
-\</div>
+</div>
 
 ---
 
@@ -35,92 +47,84 @@ I enjoy exploring the intersection of software engineering, automation, and hard
 
 A selection of systems and products I'm building, developing, or exploring.
 
-\<table> \<tr> \<td width="50%" valign="top">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏛️ BTRPS</h3>
+      <strong>Basey Transport Regulation and Permit System</strong>
+      <p>A municipal transport regulation platform designed to modernize tricycle and habal-habal permit administration.</p>
+      <ul>
+        <li>Role-based access control</li>
+        <li>Permit lifecycle management</li>
+        <li>PostgreSQL database architecture</li>
+        <li>Auditable administrative operations</li>
+        <li>Document generation and deployment infrastructure</li>
+      </ul>
+      <strong>Stack:</strong><br/>
+      <code>NestJS</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle</code> <code>Supabase</code> <code>Cloudflare</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📄 ResuRemake</h3>
+      <strong>Resume & CV Creation Platform</strong>
+      <p>A resume design and management platform focused on professional presentation, reusable credentials, and flexible document layouts.</p>
+      <ul>
+        <li>30+ resume and CV templates</li>
+        <li>Live document preview</li>
+        <li>A4 PDF generation</li>
+        <li>Resume data persistence</li>
+        <li>Cloudflare Workers architecture</li>
+      </ul>
+      <strong>Stack:</strong><br/>
+      <code>Vue 3</code> <code>JavaScript</code> <code>Tailwind CSS</code> <code>Vite</code> <code>Cloudflare Workers</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💰 SmartSave</h3>
+      <strong>Personal Finance & Savings Tracker</strong>
+      <p>A financial tracking application designed to help users monitor savings and forecast when they can achieve their purchase goals.</p>
+      <ul>
+        <li>Savings progress tracking</li>
+        <li>Purchase goal forecasting</li>
+        <li>Estimated purchase dates</li>
+        <li>Interactive financial dashboards</li>
+        <li>Full-stack application architecture</li>
+      </ul>
+      <strong>Stack:</strong><br/>
+      <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code> <code>PostgreSQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚀 Leapify</h3>
+      <strong>AI-Assisted Career Platform</strong>
+      <p>A career development platform concept combining tools for job seekers into one experience.</p>
+      <ul>
+        <li>Resume creation</li>
+        <li>AI-assisted interview preparation</li>
+        <li>AI-powered job discovery</li>
+        <li>Career development workflows</li>
+      </ul>
+      <strong>Focus:</strong><br/>
+      <code>AI Integration</code> <code>Product Engineering</code> <code>Web Development</code>
+    </td>
+  </tr>
+</table>
 
-### 🏛️ BTRPS
+<details>
+  <summary><strong>🎓 Other Projects & Experiments</strong></summary>
 
-**Basey Transport Regulation and Permit System**
+  ### ScholarBridge
 
-A municipal transport regulation platform designed to modernize tricycle and habal-habal permit administration.
+  A mobile-oriented platform concept for connecting students through product and service publishing and peer-to-peer trading.
 
-- Role-based access control
-- Permit lifecycle management
-- PostgreSQL database architecture
-- Auditable administrative operations
-- Document generation and deployment infrastructure
+  `Python` `Flask` `Kivy` `MySQL`
 
-**Stack:**
-`NestJS` `TypeScript` `PostgreSQL` `Drizzle` `Supabase` `Cloudflare`
+  ### Embedded Systems & IoT
 
-\</td>
-\<td width="50%" valign="top">
+  Experiments involving microcontrollers, sensors, telemetry, and digital logic.
 
-### 📄 ResuRemake
+  `C++` `Arduino` `ESP8266` `IoT`
 
-**Resume & CV Creation Platform**
-
-A resume design and management platform focused on professional presentation, reusable credentials, and flexible document layouts.
-
-- 30+ resume and CV templates
-- Live document preview
-- A4 PDF generation
-- Persistent resume credentials
-- Cloudflare Workers architecture
-
-**Stack:**
-`Vue 3` `JavaScript` `Tailwind CSS` `Vite` `Cloudflare Workers`
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-### 💰 SmartSave
-
-**Personal Finance & Savings Tracker**
-
-A financial tracking application designed to help users monitor savings and forecast when they can achieve their purchase goals.
-
-- Savings progress tracking
-- Purchase goal forecasting
-- Estimated purchase dates
-- Interactive financial dashboards
-- Full-stack application architecture
-
-**Stack:**
-`React` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL`
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🚀 Leapify
-
-**AI-Assisted Career Platform**
-
-A career development platform concept combining tools for job seekers into one experience.
-
-- Resume creation
-- AI-assisted interview preparation
-- AI-powered job discovery
-- Career development workflows
-
-**Focus:**
-`AI Integration` `Product Engineering` `Web Development`
-
-\</td> \</tr> \</table>
-
-\<details> \<summary>\<b>Other Projects & Experiments\</b>\</summary>
-
-### 🎓 ScholarBridge
-
-A mobile-oriented platform concept for connecting students through product and service publishing and peer-to-peer trading.
-
-`Python` `Flask` `Kivy` `MySQL`
-
-### 🔌 Embedded Systems & IoT
-
-Experiments involving microcontrollers, sensors, telemetry, and digital logic.
-
-`C++` `Arduino` `ESP8266` `IoT`
-
-\</details>
+</details>
 
 ---
 
@@ -128,70 +132,74 @@ Experiments involving microcontrollers, sensors, telemetry, and digital logic.
 
 Technologies I work with across my projects and experiments.
 
-\<div align="center">
+<div align="center">
 
 ### Languages
 
-\<img src="[https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,html,css&theme=dark](https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,html,css\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,html,css&theme=dark" alt="Programming languages" />
 
 ### Frontend Development
 
-\<img src="[https://skillicons.dev/icons?i=vue,react,tailwind,vite,bootstrap&theme=dark](https://skillicons.dev/icons?i=vue,react,tailwind,vite,bootstrap\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=vue,react,tailwind,vite,bootstrap&theme=dark" alt="Frontend technologies" />
 
 ### Backend & Databases
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,flask,postgres,mysql,supabase&theme=dark](https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,flask,postgres,mysql,supabase\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,flask,postgres,mysql,supabase&theme=dark" alt="Backend and database technologies" />
 
 ### Infrastructure & Development Tools
 
-\<img src="[https://skillicons.dev/icons?i=linux,bash,docker,cloudflare,git,github,vscode,arduino&theme=dark](https://skillicons.dev/icons?i=linux,bash,docker,cloudflare,git,github,vscode,arduino\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,cloudflare,git,github,vscode,arduino&theme=dark" alt="Development tools" />
 
-\</div>
+</div>
 
 ---
 
 ## `04` — GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=HeavenLouisseC&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=HeavenLouisseC\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=HeavenLouisseC&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=HeavenLouisseC&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=HeavenLouisseC\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HeavenLouisseC&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
 
-\<br/>
+<br/>
 
-\<img width="65%" src="[https://github-readme-streak-stats.herokuapp.com/?user=HeavenLouisseC&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=HeavenLouisseC\&theme=tokyonight\&hide_border=true)" />
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=HeavenLouisseC&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-\</div>
+</div>
 
 ---
 
 ## `05` — Contribution Activity
 
-\<div align="center">
+<div align="center">
 
 ### 🐍 Contribution Snake
 
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/HeavenLouisseC/HeavenLouisseC/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/HeavenLouisseC/HeavenLouisseC/output/github-contribution-grid-snake-dark.svg)">   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/HeavenLouisseC/HeavenLouisseC/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/HeavenLouisseC/HeavenLouisseC/output/github-contribution-grid-snake.svg)">   \<img alt="GitHub contribution snake animation" src="[https://raw.githubusercontent.com/HeavenLouisseC/HeavenLouisseC/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/HeavenLouisseC/HeavenLouisseC/output/github-contribution-grid-snake.svg)" width="100%"> \</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HeavenLouisseC/HeavenLouisseC/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HeavenLouisseC/HeavenLouisseC/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/HeavenLouisseC/HeavenLouisseC/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
 
 ### 📈 Contribution Graph
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=HeavenLouisseC&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=HeavenLouisseC\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HeavenLouisseC&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Thanks for visiting!
 
 *Designing experiences. Engineering solutions. Building what's next.*
 
-\<a href="mailto\:heavenlouisse123\@gmail.com">
-&#x20; \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s%20Connect-0B192C?style=for-the-badge&logo=minutemailer&logoColor=white" />
-\</a>
+<a href="mailto:heavenlouisse123@gmail.com">
+  <img src="https://img.shields.io/badge/Let's%20Connect-0B192C?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Let's connect" />
+</a>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:0B192C&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06B6D4,50:075985,100:0B192C\&height=110\&section=footer)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:0B192C&height=110&section=footer" alt="Footer banner" />
 
-\</div>
+</div>
