@@ -1,205 +1,395 @@
-![Animated Header](https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,25:0B192C,60:075985,100:06B6D4&text=HEAVEN%20LOUISSE&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20COMPUTER%20ENGINEERING&descSize=16&descAlignY=58&animation=twinkling)
+<div align="center">
+  <a href="https://github.com/HeavenLouisseC">
+    <img src="./assets/hero-banner.svg" alt="HeavenLouisseC — Independent Software Developer Portfolio" width="100%" />
+  </a>
+</div>
 
-![Typing Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=800&height=55&lines=I+turn+ideas+into+working+software.;Building+systems.+Designing+experiences.;Exploring+AI%2C+automation%2C+and+interactive+worlds.;One+project.+One+commit.+One+step+forward.)
+<br />
 
-[![Email](https://img.shields.io/badge/EMAIL-0B192C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heavenlouisse123@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heaven-louisse-al-ajlan-1775ba419)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HeavenLouisseC)
+<div align="center">
+  <a href="#featured-projects">
+    <img src="https://img.shields.io/badge/Featured_Projects-B91C1C?style=for-the-badge" alt="Featured Projects" />
+  </a>
+  <a href="#currently-building--exploring">
+    <img src="https://img.shields.io/badge/Currently_Building-171717?style=for-the-badge" alt="Currently Building" />
+  </a>
+  <a href="#technologies--tools">
+    <img src="https://img.shields.io/badge/Tech_Stack-7F1D1D?style=for-the-badge" alt="Tech Stack" />
+  </a>
+  <a href="#lets-connect">
+    <img src="https://img.shields.io/badge/Let's_Connect-EAB308?style=for-the-badge&logoColor=171717" alt="Let's Connect" />
+  </a>
+</div>
 
-![Profile Views](https://komarev.com/ghpvc/?username=HeavenLouisseC&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS)
+<br />
 
----
-
-## `01` / SYSTEM PROFILE
-
-![Coding Animation](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
-
-### Hello, World! I'm Heaven. 👋
-
-I'm a Computer Engineering student and software developer who enjoys transforming ideas into functional digital products.
-
-I work across the development process—from designing interfaces and building application logic to developing backend systems, managing databases, and deploying applications.
-
-I'm especially interested in the intersection of software engineering, artificial intelligence, automation, and interactive experiences.
-
-- 🎓 **Background:** Computer Engineering
-- 💻 **Focus:** Full-Stack Development
-- 🧠 **Interests:** System Architecture, AI Integration, Automation
-- ☁️ **Infrastructure:** Cloudflare, Linux, Cloud Deployment
-- 🎮 **Creative Side:** Game Development and 3D Environments
-- ⚡ **Mindset:** Learn continuously. Build intentionally. Improve relentlessly.
+> **Hi, I'm Heaven (`@HeavenLouisseC`)** — an independent software developer turning ideas into practical, thoughtfully designed digital products. I build software across web platforms, civic administration tools, career technology, AI utilities, and 3D games—combining software engineering, product thinking, and user-centered design.
 
 ---
 
-## `02` / FEATURED PROJECTS
+## About Me
 
-![Project Typing Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=06B6D4&center=true&vCenter=true&width=650&height=35&lines=Four+projects.+Four+different+challenges.;From+web+platforms+to+interactive+3D+worlds.;Built+with+curiosity%2C+creativity%2C+and+code.)
+I work independently across the full arc of building software: identifying concrete problems, designing clear interfaces, and engineering functional systems that people can actually use.
 
-### 🌐 01 — CommuniRoute
-
-**Community-Focused Web Project**
-
-A live web project built and deployed through Cloudflare Workers.
-
-[![Open CommuniRoute](https://img.shields.io/badge/OPEN%20LIVE%20PROJECT-06B6D4?style=for-the-badge&logo=cloudflare&logoColor=white)](https://communiroute.heavenlouisse123.workers.dev/)
-
-[Visit CommuniRoute →](https://communiroute.heavenlouisse123.workers.dev/)
+Rather than limiting myself to a single niche, I build across multiple domains—**transportation technology, career tools, municipal systems, artificial intelligence, developer infrastructure, personal finance, education technology, creative software, and game development**. Every project is an exercise in balancing clean engineering with purposeful design.
 
 ---
 
-### 📄 02 — ResuRemake
+## Featured Projects
 
-**Resume & CV Creation Platform**
+Four flagship projects that represent the breadth of what I design and build.
 
-*Present. Apply. Advance.*
+<br />
 
-A resume creation and design platform that helps job seekers improve their professional presentation through resume creation, redesign, and CV formatting.
+### 01 · CommuniRoute
+`Transportation Technology / Travel Platform` · `Active`
 
-**Highlights**
+<table width="100%">
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="https://communiroute.heavenlouisse123.workers.dev">
+        <img src="./assets/project-communiroute.svg" alt="CommuniRoute — Abstract transit route illustration" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>A public bus transportation website designed for travellers.</strong></p>
+      <p>CommuniRoute focuses on making public bus transportation information more accessible through a dedicated, passenger-oriented digital platform—bringing structure and clarity to the travel discovery experience.</p>
+      <p><strong>Focus Areas:</strong></p>
+      <ul>
+        <li>Accessible public bus transportation information</li>
+        <li>Passenger-first navigation and clear route presentation</li>
+        <li>Dedicated web experience built for travellers</li>
+      </ul>
+      <br />
+      <p>
+        <a href="https://communiroute.heavenlouisse123.workers.dev">
+          <img src="https://img.shields.io/badge/Live_Application-B91C1C?style=for-the-badge&logo=cloudflare&logoColor=FFFFFF" alt="CommuniRoute Live Application" />
+        </a>
+         
+        <a href="https://github.com/HeavenLouisseC/CommuniRoute">
+          <img src="https://img.shields.io/badge/Repository-171717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="CommuniRoute Repository" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-- 30+ handcrafted resume and CV designs
-- Real-time split-screen document preview
-- Reusable resume credentials across templates
-- A4 PDF generation
-- Photo cropping and layout customization
-- JSON backup and import
-- Cloudflare Workers deployment
+<br />
 
-**Technology Stack**
+### 02 · ResuRemake
+`Career Technology / Resume Design Platform` · `Active`
 
-![ResuRemake Stack](https://skillicons.dev/icons?i=vue,js,tailwind,vite,cloudflare&theme=dark)
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Present. Apply. Advance.</strong> — <em>Design first. Pay after approval.</em></p>
+      <p>ResuRemake is a resume and CV creation, redesign, and formatting platform built to help individuals present their professional experience through clean, thoughtfully structured documents.</p>
+      <p><strong>Core Scope:</strong></p>
+      <ul>
+        <li>Resume creation and structured CV redesign</li>
+        <li>Document formatting and template-driven layouts</li>
+        <li>Clean editorial typography focused on readability</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/-Vue_3-F5F5F5?style=flat-square&logo=vuedotjs&logoColor=FFFFFF&labelColor=B91C1C" alt="Vue 3" />
+        <img src="https://img.shields.io/badge/-Tailwind_CSS-F5F5F5?style=flat-square&logo=tailwindcss&logoColor=FFFFFF&labelColor=171717" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/-Cloudflare_Workers-F5F5F5?style=flat-square&logo=cloudflareworkers&logoColor=FFFFFF&labelColor=7F1D1D" alt="Cloudflare Workers" />
+        <img src="https://img.shields.io/badge/-Express_(Local_Dev)-F5F5F5?style=flat-square&logo=express&logoColor=FFFFFF&labelColor=171717" alt="Express" />
+      </p>
+      <br />
+      <p>
+        <a href="https://resuremake.heavenlouisse123.workers.dev">
+          <img src="https://img.shields.io/badge/Live_Application-B91C1C?style=for-the-badge&logo=cloudflare&logoColor=FFFFFF" alt="ResuRemake Live Application" />
+        </a>
+         
+        <a href="https://github.com/HeavenLouisseC/ResuRemake">
+          <img src="https://img.shields.io/badge/Repository-171717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="ResuRemake Repository" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="middle">
+      <a href="https://resuremake.heavenlouisse123.workers.dev">
+        <img src="./assets/project-resuremake.svg" alt="ResuRemake — Editorial resume document illustration" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-[![Explore ResuRemake](https://img.shields.io/badge/EXPLORE%20LIVE%20PROJECT-06B6D4?style=for-the-badge&logo=cloudflare&logoColor=white)](https://resuremake.heavenlouisse123.workers.dev/)
+<br />
 
-[Visit ResuRemake →](https://resuremake.heavenlouisse123.workers.dev/) · [Source Code](https://github.com/HeavenLouisseC/ResuRemake)
+### 03 · BTRPS — Basey Transport Regulation and Permit System
+`Government Technology / Municipal Administration` · `Active`
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="https://btrps.pages.dev">
+        <img src="./assets/project-btrps.svg" alt="BTRPS — Municipal permit and civic administration illustration" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>An in-office municipal transport regulation and permit management system for Basey, Samar, Philippines.</strong></p>
+      <p>Designed to support authorized municipal personnel in managing and regulating local tricycle and habal-habal operations. Actual fee collection is handled by the Treasury, while the system tracks assessment and payment status; select workflows remain subject to municipal approval.</p>
+      <details>
+        <summary><strong>System Modules & Operational Scope</strong></summary>
+        <br />
+        <ul>
+          <li>Staff authentication with Administrator and Encoder roles</li>
+          <li>Operator, vehicle, and MTOP record management</li>
+          <li>Permit lifecycle management, sticker templates, and permit templates</li>
+          <li>Violation tracking and assessment/payment status records</li>
+          <li>Reports, audit history, and document management</li>
+        </ul>
+      </details>
+      <br />
+      <p>
+        <img src="https://img.shields.io/badge/-NestJS-F5F5F5?style=flat-square&logo=nestjs&logoColor=FFFFFF&labelColor=B91C1C" alt="NestJS" />
+        <img src="https://img.shields.io/badge/-TypeScript-F5F5F5?style=flat-square&logo=typescript&logoColor=FFFFFF&labelColor=171717" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/-PostgreSQL-F5F5F5?style=flat-square&logo=postgresql&logoColor=FFFFFF&labelColor=7F1D1D" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/-Supabase-F5F5F5?style=flat-square&logo=supabase&logoColor=FFFFFF&labelColor=171717" alt="Supabase" />
+        <img src="https://img.shields.io/badge/-Drizzle_ORM-F5F5F5?style=flat-square&logo=drizzle&logoColor=FFFFFF&labelColor=B91C1C" alt="Drizzle ORM" />
+        <img src="https://img.shields.io/badge/-Cloudflare_Pages-F5F5F5?style=flat-square&logo=cloudflarepages&logoColor=FFFFFF&labelColor=7F1D1D" alt="Cloudflare Pages" />
+        <img src="https://img.shields.io/badge/-Render_Docker_API-F5F5F5?style=flat-square&logo=render&logoColor=FFFFFF&labelColor=171717" alt="Render Docker API" />
+      </p>
+      <br />
+      <p>
+        <a href="https://btrps.pages.dev">
+          <img src="https://img.shields.io/badge/Live_Application-B91C1C?style=for-the-badge&logo=cloudflarepages&logoColor=FFFFFF" alt="BTRPS Live Application" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+### 04 · NeonNexus: Billionaire City
+`Game Development / 3D City-Building` · `In Development`
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>A low-poly 3D city-building tycoon project with a distinct stylized visual direction.</strong></p>
+      <p>Built with custom 3D assets and stylized low-poly city geometry. The repository documents Windows and Android platform information alongside release screenshots from ongoing development.</p>
+      <p><strong>Development Tools:</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/-Godot_4.7.2-F5F5F5?style=flat-square&logo=godotengine&logoColor=FFFFFF&labelColor=B91C1C" alt="Godot 4.7.2" />
+        <img src="https://img.shields.io/badge/-Blender_5.2.3-F5F5F5?style=flat-square&logo=blender&logoColor=FFFFFF&labelColor=171717" alt="Blender 5.2.3" />
+      </p>
+      <br />
+      <p>
+        <a href="https://github.com/HeavenLouisseC/NeonNexus">
+          <img src="https://img.shields.io/badge/View_Repository_&_Screenshots-B91C1C?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="NeonNexus Repository" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="middle">
+      <!-- TIP: Replace ./assets/project-neonnexus.svg with a verified raw URL to an actual release screenshot from HeavenLouisseC/NeonNexus once confirmed -->
+      <a href="https://github.com/HeavenLouisseC/NeonNexus">
+        <img src="./assets/project-neonnexus.svg" alt="NeonNexus: Billionaire City — Low-poly skyline concept illustration" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🏙️ 03 — NeonNexus: Billionaire City
+## Currently Building & Exploring
 
-**3D Business Empire & City-Building Tycoon**
+A secondary collection of active experiments, early-stage prototypes, and planned software systems across AI infrastructure, fintech, career tech, and developer tooling.
 
-A low-poly 3D isometric business simulation where players start as entrepreneurs and build an expanding business empire across a living city.
-
-**Highlights**
-
-- 4 specialized city districts
-- 48 interactive development plots
-- 23 data-driven businesses
-- Living city simulation with pedestrians and vehicles
-- Business management, staffing, research, and progression
-- AI rival corporations and market competition
-- Windows desktop release
-- Android development build
-
-**Technology Stack**
-
-![NeonNexus Stack](https://skillicons.dev/icons?i=godot,blender&theme=dark)
-
-[![View Source](https://img.shields.io/badge/VIEW%20SOURCE-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HeavenLouisseC/NeonNexus)
-[![Get the Game](https://img.shields.io/badge/GET%20THE%20GAME-0B192C?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/HeavenLouisseC/NeonNexus/releases)
-
----
-
-### 💰 04 — SmartSave
-
-**Personal Finance & Savings Tracker**
-
-A savings and financial goal-tracking project designed to help users understand their progress toward purchases and estimate when they may reach their goals.
-
-**Highlights**
-
-- Savings progress tracking
-- Purchase goal forecasting
-- Estimated purchase dates based on savings patterns
-- Financial planning and tracking foundations
-- Product and engineering documentation
-
-**Technology Stack**
-
-![SmartSave Stack](https://skillicons.dev/icons?i=ts,react,tailwind,supabase,postgres&theme=dark)
-
-[![View SmartSave](https://img.shields.io/badge/VIEW%20SOURCE%20CODE-0B192C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HeavenLouisseC/SmartSave)
-
----
-
-## `03` / UPCOMING PROJECTS
-
-![Upcoming Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=600&height=35&lines=More+ideas+are+in+the+pipeline.;Currently+under+development+or+exploration.;Stay+tuned+for+what's+next...)
-
-These repositories represent experiments, concepts, and projects that I'm continuing to explore. More details will be added as they evolve.
-
-| Project | Repository |
-|:--|:--|
-| 🤖 **Echo** | [Explore Repository](https://github.com/HeavenLouisseC/Echo) |
-| 🔗 **Echo Companion** | [Explore Repository](https://github.com/HeavenLouisseC/Echo-Companion) |
-| 🎓 **ScholarBridge** | [Explore Repository](https://github.com/HeavenLouisseC/ScholarBridge) |
-| 🎨 **PixelMake** | [Explore Repository](https://github.com/HeavenLouisseC/PixelMake) |
-| 🚀 **Leapify** | [Explore Repository](https://github.com/HeavenLouisseC/Leapify) |
-| 🖱️ **LogiClick** | [Explore Repository](https://github.com/HeavenLouisseC/LogiClick) |
-
-<details>
-<summary><strong>🔍 Peek into my upcoming repositories</strong></summary>
-
-- **Echo:** An AI chat-agent project based on Cloudflare's Agents SDK and Workers AI.
-- **Echo Companion:** A local workstation bridge for the Echo agent, with sandboxed file access and approval controls.
-- **ScholarBridge:** A software design school project.
-- **PixelMake:** A creative development experiment.
-- **Leapify:** A career-development platform concept.
-- **LogiClick:** An additional software development project.
-
-</details>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Echo</strong> · <sub><code>Experimental</code></sub><br />
+      <sub><em>AI / Cloud Applications</em></sub>
+      <p>A Cloudflare-based AI chat agent starter project exploring edge-hosted conversational agents using Cloudflare Workers, Cloudflare Agents SDK, Workers AI, Vite, React, and Kumo UI.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Echo-Companion</strong> · <sub><code>In Development</code></sub><br />
+      <sub><em>Local AI Infrastructure / Developer Tools</em></sub>
+      <p>A local workstation bridge connecting the cloud-based Echo AI agent to a local environment, designed around filesystem sandboxing, approval-based operations, backups, and WebSocket communication.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>SmartSave</strong> · <sub><code>In Development</code></sub><br />
+      <sub><em>Fintech / Savings Management</em></sub>
+      <p>A savings tracker MVP for general users featuring savings tracking, purchase goal forecasting, and estimated target purchase dates based on daily savings (such as projecting when a user can afford a bicycle). Structured across <code>shared</code>, <code>server</code>, and <code>client</code> workspaces.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Leapify</strong> · <sub><code>Concept</code></sub><br />
+      <sub><em>Career Technology</em></sub>
+      <p>A foundation-first job-search platform concept aimed at a general audience on a freemium model. Planned pillars include resume creation, AI-assisted job interviews, and AI-assisted job discovery.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>PixelMake</strong> · <sub><code>Requires Verification</code></sub><br />
+      <sub><em>Creative Developer Tools</em></sub>
+      <p>A pnpm workspace monorepo organized around <code>apps</code>, <code>packages</code>, and an <code>mcp-server</code> with documentation and tests. Full product scope pending documentation update.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>ScholarBridge</strong> · <sub><code>Requires Verification</code></sub><br />
+      <sub><em>Education Technology</em></sub>
+      <p>An education technology project structured with Python, Kivy-related tooling, and Buildozer configuration (<code>main.py</code>, <code>api.py</code>). Product capabilities pending verification.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Logiclick</strong> · <sub><code>Requires Verification</code></sub><br />
+      <sub><em>Upcoming Software System</em></sub>
+      <p>Early-stage repository in progress. Project scope, architecture, and technical stack will be documented as development advances.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>EID</strong> · <sub><code>Requires Verification</code></sub><br />
+      <sub><em>Upcoming Software System</em></sub>
+      <p>Web project initialized with React, Vite, and Oxlint. Product scope and core functionality will be updated once finalized.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## `04` / TECHNOLOGY ARSENAL
+## Technologies & Tools
 
-![Tech Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2400&pause=900&color=06B6D4&center=true&vCenter=true&width=500&height=30&lines=My+ever-growing+toolkit.;Different+tools.+Different+possibilities.)
+Technologies and platforms used across the projects featured above—organized by layer rather than proficiency ranking.
 
-### Languages
-
-![Languages](https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,html,css&theme=dark)
-
-### Frontend Development
-
-![Frontend](https://skillicons.dev/icons?i=vue,react,tailwind,vite,bootstrap&theme=dark)
-
-### Backend & Databases
-
-![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,supabase&theme=dark)
-
-### Cloud & Development Tools
-
-![Infrastructure](https://skillicons.dev/icons?i=cloudflare,linux,bash,docker,git,github,vscode&theme=dark)
-
-### Game Development & Hardware
-
-![Creative Tools](https://skillicons.dev/icons?i=godot,blender,arduino&theme=dark)
+<table width="100%">
+  <tr>
+    <td width="24%" valign="top"><strong>Frontend</strong></td>
+    <td width="76%">
+      <img src="https://img.shields.io/badge/-Vue_3-F5F5F5?style=flat-square&logo=vuedotjs&logoColor=FFFFFF&labelColor=B91C1C" alt="Vue 3" />
+      <img src="https://img.shields.io/badge/-React-F5F5F5?style=flat-square&logo=react&logoColor=FFFFFF&labelColor=171717" alt="React" />
+      <img src="https://img.shields.io/badge/-Vite-F5F5F5?style=flat-square&logo=vite&logoColor=FFFFFF&labelColor=7F1D1D" alt="Vite" />
+      <img src="https://img.shields.io/badge/-Tailwind_CSS-F5F5F5?style=flat-square&logo=tailwindcss&logoColor=FFFFFF&labelColor=171717" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/UI-Kumo_UI-F5F5F5?style=flat-square&labelColor=B91C1C" alt="Kumo UI" />
+      <img src="https://img.shields.io/badge/Lint-Oxlint-F5F5F5?style=flat-square&labelColor=171717" alt="Oxlint" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Backend & Languages</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/-TypeScript-F5F5F5?style=flat-square&logo=typescript&logoColor=FFFFFF&labelColor=B91C1C" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/-NestJS-F5F5F5?style=flat-square&logo=nestjs&logoColor=FFFFFF&labelColor=7F1D1D" alt="NestJS" />
+      <img src="https://img.shields.io/badge/-Node.js-F5F5F5?style=flat-square&logo=nodedotjs&logoColor=FFFFFF&labelColor=171717" alt="Node.js" />
+      <img src="https://img.shields.io/badge/-Express-F5F5F5?style=flat-square&logo=express&logoColor=FFFFFF&labelColor=171717" alt="Express" />
+      <img src="https://img.shields.io/badge/-Python-F5F5F5?style=flat-square&logo=python&logoColor=FFFFFF&labelColor=B91C1C" alt="Python" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Database & Infrastructure</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/-PostgreSQL-F5F5F5?style=flat-square&logo=postgresql&logoColor=FFFFFF&labelColor=7F1D1D" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/-Supabase-F5F5F5?style=flat-square&logo=supabase&logoColor=FFFFFF&labelColor=171717" alt="Supabase" />
+      <img src="https://img.shields.io/badge/-Drizzle_ORM-F5F5F5?style=flat-square&logo=drizzle&logoColor=FFFFFF&labelColor=B91C1C" alt="Drizzle ORM" />
+      <img src="https://img.shields.io/badge/-Cloudflare_Workers-F5F5F5?style=flat-square&logo=cloudflareworkers&logoColor=FFFFFF&labelColor=B91C1C" alt="Cloudflare Workers" />
+      <img src="https://img.shields.io/badge/-Cloudflare_Pages-F5F5F5?style=flat-square&logo=cloudflarepages&logoColor=FFFFFF&labelColor=7F1D1D" alt="Cloudflare Pages" />
+      <img src="https://img.shields.io/badge/-Render-F5F5F5?style=flat-square&logo=render&logoColor=FFFFFF&labelColor=171717" alt="Render" />
+      <img src="https://img.shields.io/badge/-pnpm-F5F5F5?style=flat-square&logo=pnpm&logoColor=FFFFFF&labelColor=EAB308" alt="pnpm" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>AI & Integrations</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Cloudflare-Agents_SDK-F5F5F5?style=flat-square&labelColor=B91C1C" alt="Cloudflare Agents SDK" />
+      <img src="https://img.shields.io/badge/Cloudflare-Workers_AI-F5F5F5?style=flat-square&labelColor=7F1D1D" alt="Workers AI" />
+      <img src="https://img.shields.io/badge/Protocol-MCP-F5F5F5?style=flat-square&labelColor=171717" alt="MCP" />
+      <img src="https://img.shields.io/badge/Realtime-WebSockets-F5F5F5?style=flat-square&labelColor=171717" alt="WebSockets" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Game Dev, 3D & App Tooling</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/-Godot-F5F5F5?style=flat-square&logo=godotengine&logoColor=FFFFFF&labelColor=B91C1C" alt="Godot" />
+      <img src="https://img.shields.io/badge/-Blender-F5F5F5?style=flat-square&logo=blender&logoColor=FFFFFF&labelColor=171717" alt="Blender" />
+      <img src="https://img.shields.io/badge/Python-Kivy-F5F5F5?style=flat-square&labelColor=7F1D1D" alt="Kivy" />
+      <img src="https://img.shields.io/badge/Packaging-Buildozer-F5F5F5?style=flat-square&labelColor=171717" alt="Buildozer" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## `05` / GITHUB ANALYTICS
+## How I Approach Development
 
-![Analytics Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2400&pause=900&color=38BDF8&center=true&vCenter=true&width=450&height=30&lines=Every+commit+tells+a+story.;Progress+is+built+one+day+at+a+time.)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HeavenLouisseC&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HeavenLouisseC&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=HeavenLouisseC&theme=tokyonight&hide_border=true)
-
-### Contribution Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=HeavenLouisseC&theme=tokyo-night&hide_border=true&area=true)
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <strong>User-Centered Design</strong><br />
+      <sub>Every screen and workflow is designed for clarity—reducing friction for commuters, job seekers, municipal staff, and players alike.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Practical Problem-Solving</strong><br />
+      <sub>Software should earn its place by solving a concrete need cleanly rather than adding complexity for its own sake.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Maintainable Architecture</strong><br />
+      <sub>Clean module boundaries, structured workspaces, and thoughtful data modeling so projects remain easy to extend.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Security-Conscious Building</strong><br />
+      <sub>Respecting operational boundaries through role separation, sandboxed local bridges, approval flows, and auditability where required.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Clear Documentation</strong><br />
+      <sub>Honest project scoping, readable repository documentation, and transparent separation between live capabilities and planned work.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Foundation-First Iteration</strong><br />
+      <sub>Building solid foundations first, shipping real applications, and refining through continuous exploration.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## `06` / TRANSMISSION END
+## GitHub Activity
 
-![Closing Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&height=50&lines=Thanks+for+visiting+my+profile!;Have+an+idea%3F+Let's+build+it.;See+you+in+the+next+commit+%F0%9F%9A%80)
+Browse all public repositories, recent commits, and live contribution activity directly on GitHub rather than relying on fragile third-party stat cards.
 
-**Designing experiences. Engineering solutions. Building what's next.**
+<p>
+  <a href="https://github.com/HeavenLouisseC?tab=repositories">
+    <img src="https://img.shields.io/badge/Browse_All_Repositories-171717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Browse All Repositories" />
+  </a>
+   
+  <a href="https://github.com/HeavenLouisseC">
+    <img src="https://img.shields.io/github/followers/HeavenLouisseC?style=for-the-badge&label=Followers&labelColor=B91C1C&color=F5F5F5" alt="GitHub Followers" />
+  </a>
+</p>
 
-[![Let's Connect](https://img.shields.io/badge/LET'S%20CONNECT-0B192C?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:heavenlouisse123@gmail.com)
+---
 
-![Animated Footer](https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:0B192C&height=150&section=footer&animation=twinkling)
+## Let's Connect
+
+Interested in collaborating on a product, discussing a software project, or exploring an idea together? Reach out through GitHub—or use the verified channels below once added.
+
+<p>
+  <a href="https://github.com/HeavenLouisseC">
+    <img src="https://img.shields.io/badge/GitHub-@HeavenLouisseC-B91C1C?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub Profile" />
+  </a>
+  <!--
+  UNCOMMENT AND REPLACE WITH YOUR VERIFIED CONTACT DETAILS:
+
+   
+  <a href="mailto:YOUR_VERIFIED_EMAIL">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-171717?style=for-the-badge&logo=gmail&logoColor=FACC15" alt="Email" />
+  </a>
+   
+  <a href="YOUR_VERIFIED_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-7F1D1D?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+  </a>
+   
+  <a href="YOUR_VERIFIED_WEBSITE_URL">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-EAB308?style=for-the-badge&logoColor=171717" alt="Portfolio Website" />
+  </a>
+  -->
+</p>
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer-banner.svg" alt="HeavenLouisseC — Turning Ideas Into Thoughtfully Designed Software Products" width="100%" />
+</div>

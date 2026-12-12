@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">HeavenLouisseC — Independent Software Developer</title>
+  <desc id="hero-desc">Editorial white-first portfolio banner with red identity accents and golden yellow highlights for HeavenLouisseC.</desc>
+
+  <defs>
+    <pattern id="subtle-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#F0F0F0" stroke-width="1" />
+    </pattern>
+    <clipPath id="canvas-clip">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#canvas-clip)">
+    
+    <rect width="1200" height="320" fill="#FFFFFF" />
+    <rect x="760" y="0" width="440" height="320" fill="#FAFAFA" />
+    <rect x="760" y="0" width="440" height="320" fill="url(#subtle-grid)" />
+    <line x1="760" y1="0" x2="760" y2="320" stroke="#E5E5E5" stroke-width="1" />
+
+    
+    <rect x="0" y="0" width="14" height="320" fill="#B91C1C" />
+    <rect x="0" y="0" width="14" height="72" fill="#7F1D1D" />
+    <rect x="0" y="72" width="14" height="10" fill="#EAB308" />
+
+    
+    <rect x="760" y="0" width="440" height="4" fill="#B91C1C" />
+    <rect x="1116" y="0" width="84" height="4" fill="#FACC15" />
+
+    
+    <rect x="56" y="48" width="234" height="28" rx="4" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1" />
+    <circle cx="72" cy="62" r="4.5" fill="#B91C1C" />
+    <circle cx="85" cy="62" r="3" fill="#EAB308" />
+    <text x="98" y="66.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#737373">INDEPENDENT DEVELOPER</text>
+
+    
+    <text x="56" y="138" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#171717">Heaven Louisse</text>
+
+    
+    <text x="58" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#B91C1C">@HeavenLouisseC</text>
+    <rect x="224" y="165" width="38" height="3" rx="1.5" fill="#EAB308" />
+
+    
+    <text x="56" y="216" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#171717">Turning ideas into thoughtfully designed, functional software products.</text>
+    <text x="56" y="244" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14.5" fill="#737373">Web Platforms · Career Tech · Municipal Systems · AI Tooling · 3D Games</text>
+
+    
+    <rect x="56" y="274" width="64" height="4" rx="2" fill="#B91C1C" />
+    <rect x="128" y="274" width="24" height="4" rx="2" fill="#EAB308" />
+    <rect x="160" y="274" width="12" height="4" rx="2" fill="#E5E5E5" />
+
+    
+    
+    <rect x="810" y="42" width="340" height="236" rx="12" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1.2" />
+
+    
+    <rect x="828" y="60" width="144" height="92" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1" />
+    <path d="M 846 122 C 874 122, 876 86, 904 86 L 952 86" fill="none" stroke="#B91C1C" stroke-width="3.5" stroke-linecap="round" />
+    <circle cx="846" cy="122" r="5" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2.5" />
+    <circle cx="904" cy="86" r="5" fill="#FACC15" stroke="#7F1D1D" stroke-width="2" />
+    <circle cx="952" cy="86" r="5" fill="#B91C1C" />
+    <text x="844" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#737373">01 · TRANSIT</text>
+
+    
+    <rect x="988" y="60" width="144" height="92" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1" />
+    <rect x="1008" y="74" width="104" height="10" rx="2" fill="#B91C1C" />
+    <rect x="1008" y="92" width="66" height="5" rx="2" fill="#171717" />
+    <rect x="1080" y="92" width="32" height="5" rx="2" fill="#EAB308" />
+    <rect x="1008" y="104" width="96" height="4" rx="2" fill="#D4D4D4" />
+    <rect x="1008" y="114" width="80" height="4" rx="2" fill="#D4D4D4" />
+    <text x="1006" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#737373">02 · CAREER</text>
+
+    
+    <rect x="828" y="168" width="144" height="92" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1" />
+    <rect x="844" y="184" width="34" height="38" rx="4" fill="#7F1D1D" />
+    <polygon points="861,193 870,203 861,213 852,203" fill="#FACC15" />
+    <rect x="888" y="186" width="66" height="6" rx="2" fill="#171717" />
+    <rect x="888" y="199" width="52" height="4" rx="2" fill="#A3A3A3" />
+    <rect x="888" y="210" width="60" height="4" rx="2" fill="#D4D4D4" />
+    <text x="844" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#737373">03 · CIVIC</text>
+
+    
+    <rect x="988" y="168" width="144" height="92" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1" />
+    <polygon points="1032,226 1032,192 1052,182 1052,226" fill="#B91C1C" />
+    <polygon points="1052,226 1052,182 1070,192 1070,226" fill="#7F1D1D" />
+    <polygon points="1032,192 1052,182 1070,192 1052,201" fill="#DC2626" />
+    <polygon points="1076,226 1076,202 1092,194 1092,226" fill="#171717" />
+    <polygon points="1092,226 1092,194 1106,202 1106,226" fill="#404040" />
+    <polygon points="1076,202 1092,194 1106,202 1092,209" fill="#EAB308" />
+    <text x="1006" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#737373">04 · 3D GAME</text>
+  </g>
+
+  
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" ry="16" fill="none" stroke="#E5E5E5" stroke-width="1" />
+</svg>

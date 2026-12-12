@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-labelledby="nn-title nn-desc">
+  <title id="nn-title">NeonNexus: Billionaire City — 3D City-Building Concept Artwork</title>
+  <desc id="nn-desc">Stylized isometric low-poly skyline illustration representing NeonNexus: Billionaire City in red, charcoal, golden yellow, and white.</desc>
+
+  <defs>
+    <clipPath id="nn-clip">
+      <rect x="0.5" y="0.5" width="639" height="379" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#nn-clip)">
+    <rect width="640" height="380" fill="#FFFFFF" />
+
+    
+    <rect x="0" y="0" width="640" height="56" fill="#FAFAFA" />
+    <line x1="0" y1="56" x2="640" y2="56" stroke="#E5E5E5" stroke-width="1" />
+    <rect x="0" y="0" width="640" height="4" fill="#B91C1C" />
+    <rect x="520" y="0" width="120" height="4" fill="#FACC15" />
+
+    <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#B91C1C">FLAGSHIP 04</text>
+    <text x="132" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#737373">·  LOW-POLY 3D CITY BUILDER</text>
+
+    
+    <rect x="28" y="76" width="584" height="206" rx="10" fill="#FAFAFA" stroke="#EFEFEF" stroke-width="1" />
+
+    
+    <polygon points="320,270 112,212 320,154 528,212" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1.2" />
+    
+    <polygon points="212,240 242,248 424,198 394,190" fill="#171717" />
+    <polygon points="246,174 216,182 398,232 428,224" fill="#171717" />
+    
+    <line x1="228" y1="244" x2="408" y2="194" stroke="#FACC15" stroke-width="2" stroke-dasharray="6 6" />
+    <line x1="232" y1="178" x2="412" y2="228" stroke="#FACC15" stroke-width="2" stroke-dasharray="6 6" />
+
+    
+    <polygon points="264,196 264,104 304,90 304,182" fill="#B91C1C" />
+    <polygon points="304,182 304,90 344,104 344,196" fill="#7F1D1D" />
+    <polygon points="264,104 304,90 344,104 304,118" fill="#DC2626" />
+    
+    <polygon points="292,104 304,99 316,104 304,109" fill="#FACC15" />
+
+    
+    <polygon points="356,192 356,124 388,113 388,181" fill="#262626" />
+    <polygon points="388,181 388,113 420,124 420,192" fill="#171717" />
+    <polygon points="356,124 388,113 420,124 388,135" fill="#EAB308" />
+
+    
+    <polygon points="184,210 184,158 214,148 214,200" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1" />
+    <polygon points="214,200 214,148 244,158 244,210" fill="#EFEFEF" stroke="#D4D4D4" stroke-width="1" />
+    <polygon points="184,158 214,148 244,158 214,168" fill="#B91C1C" />
+
+    
+    <polygon points="302,250 302,214 330,204 330,240" fill="#DC2626" />
+    <polygon points="330,240 330,204 358,214 358,250" fill="#7F1D1D" />
+    <polygon points="302,214 330,204 358,214 330,224" fill="#FACC15" />
+
+    
+    <line x1="274" y1="128" x2="294" y2="121" stroke="#FACC15" stroke-width="2.5" />
+    <line x1="274" y1="142" x2="294" y2="135" stroke="#FFFFFF" stroke-width="2" />
+    <line x1="274" y1="156" x2="294" y2="149" stroke="#FFFFFF" stroke-width="2" />
+    <line x1="366" y1="144" x2="380" y2="139" stroke="#FACC15" stroke-width="2.5" />
+    <line x1="366" y1="156" x2="380" y2="151" stroke="#FACC15" stroke-width="2.5" />
+
+    
+    <rect x="28" y="294" width="584" height="62" rx="10" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1" />
+    <rect x="28" y="294" width="6" height="62" rx="3" fill="#EAB308" />
+    <text x="50" y="322" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#171717">NeonNexus: Billionaire City</text>
+    <text x="50" y="343" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5" fill="#737373">Stylized low-poly 3D city-building tycoon · Godot &amp; Blender</text>
+    <rect x="514" y="313" width="80" height="24" rx="4" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1" />
+    <text x="524" y="329" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#B91C1C">3D GAME</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="639" height="379" rx="14" ry="14" fill="none" stroke="#E5E5E5" stroke-width="1" />
+</svg>

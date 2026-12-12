@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-labelledby="cr-title cr-desc">
+  <title id="cr-title">CommuniRoute — Public Bus Transportation Platform</title>
+  <desc id="cr-desc">Abstract transit route diagram illustrating public bus journeys and passenger accessibility in red, golden yellow, and white.</desc>
+
+  <defs>
+    <pattern id="cr-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.1" fill="#E5E5E5" />
+    </pattern>
+    <clipPath id="cr-clip">
+      <rect x="0.5" y="0.5" width="639" height="379" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cr-clip)">
+    <rect width="640" height="380" fill="#FFFFFF" />
+    <rect x="0" y="56" width="640" height="324" fill="url(#cr-dots)" />
+
+    
+    <rect x="0" y="0" width="640" height="56" fill="#FAFAFA" />
+    <line x1="0" y1="56" x2="640" y2="56" stroke="#E5E5E5" stroke-width="1" />
+    <rect x="0" y="0" width="640" height="4" fill="#B91C1C" />
+    <rect x="520" y="0" width="120" height="4" fill="#EAB308" />
+
+    <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#B91C1C">FLAGSHIP 01</text>
+    <text x="132" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#737373">·  PUBLIC TRANSIT PLATFORM</text>
+
+    
+    <path d="M 64 282 L 176 282 C 216 282, 224 228, 264 228 L 412 228 C 448 228, 458 264, 496 264 L 576 264" fill="none" stroke="#E5E5E5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <path d="M 196 154 L 316 154 C 350 154, 360 228, 396 228 L 538 228" fill="none" stroke="#FACC15" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <path d="M 64 236 L 144 236 C 178 236, 184 154, 224 154 L 388 154 C 424 154, 434 114, 474 114 L 568 114" fill="none" stroke="#B91C1C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <circle cx="84" cy="236" r="10" fill="#FFFFFF" stroke="#B91C1C" stroke-width="4.5" />
+    <circle cx="224" cy="154" r="11" fill="#FFFFFF" stroke="#B91C1C" stroke-width="4.5" />
+    <circle cx="224" cy="154" r="4" fill="#EAB308" />
+    <circle cx="364" cy="154" r="9" fill="#FFFFFF" stroke="#7F1D1D" stroke-width="4" />
+    <circle cx="474" cy="114" r="11" fill="#FFFFFF" stroke="#B91C1C" stroke-width="4.5" />
+    <circle cx="568" cy="114" r="10" fill="#B91C1C" />
+    <circle cx="568" cy="114" r="4" fill="#FACC15" />
+    <circle cx="538" cy="228" r="8" fill="#FFFFFF" stroke="#EAB308" stroke-width="4" />
+
+    
+    <rect x="262" y="102" width="64" height="36" rx="8" fill="#7F1D1D" />
+    <rect x="270" y="109" width="20" height="12" rx="2" fill="#FFFFFF" />
+    <rect x="294" y="109" width="24" height="12" rx="2" fill="#FFFFFF" />
+    <rect x="270" y="126" width="48" height="3" rx="1.5" fill="#FACC15" />
+    <circle cx="278" cy="138" r="5" fill="#171717" stroke="#FFFFFF" stroke-width="2" />
+    <circle cx="310" cy="138" r="5" fill="#171717" stroke="#FFFFFF" stroke-width="2" />
+
+    
+    <rect x="28" y="294" width="584" height="62" rx="10" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1" />
+    <rect x="28" y="294" width="6" height="62" rx="3" fill="#B91C1C" />
+    <text x="50" y="322" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#171717">CommuniRoute</text>
+    <text x="50" y="343" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5" fill="#737373">Accessible public bus transportation information for travellers</text>
+    <rect x="526" y="313" width="68" height="24" rx="4" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1" />
+    <text x="541" y="329" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#B91C1C">TRANSIT</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="639" height="379" rx="14" ry="14" fill="none" stroke="#E5E5E5" stroke-width="1" />
+</svg>

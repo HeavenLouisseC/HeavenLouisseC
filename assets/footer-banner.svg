@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 92" width="1200" height="92" role="img" aria-labelledby="ft-title ft-desc">
+  <title id="ft-title">HeavenLouisseC Portfolio Footer</title>
+  <desc id="ft-desc">Minimal white-first footer signature bar with red and golden yellow accents for HeavenLouisseC.</desc>
+
+  <defs>
+    <clipPath id="ft-clip">
+      <rect x="0.5" y="0.5" width="1199" height="91" rx="12" ry="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ft-clip)">
+    <rect width="1200" height="92" fill="#FFFFFF" />
+    <rect x="0" y="0" width="12" height="92" fill="#B91C1C" />
+    <rect x="0" y="68" width="12" height="24" fill="#EAB308" />
+
+    <text x="42" y="42" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#171717">HeavenLouisseC</text>
+    <text x="42" y="64" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13" fill="#737373">Independent Software Developer · Building Practical, Thoughtfully Designed Software</text>
+
+    <circle cx="1116" cy="46" r="5" fill="#B91C1C" />
+    <circle cx="1136" cy="46" r="5" fill="#7F1D1D" />
+    <circle cx="1156" cy="46" r="5" fill="#EAB308" />
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="91" rx="12" ry="12" fill="none" stroke="#E5E5E5" stroke-width="1" />
+</svg>
