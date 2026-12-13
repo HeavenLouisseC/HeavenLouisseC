@@ -23,7 +23,7 @@
 
 <br />
 
-> **Hi, I'm Heaven (`@HeavenLouisseC`)** — an independent software developer turning ideas into practical, thoughtfully designed digital products. I build software across web platforms, civic administration tools, career technology, AI utilities, and 3D games—combining software engineering, product thinking, and user-centered design.
+> **Hi, I'm Heaven Louisse** — an independent software developer turning ideas into practical, thoughtfully designed digital products. I build software across web platforms, civic administration tools, career technology, AI utilities, and 3D games—combining software engineering, product thinking, and user-centered design.
 
 ---
 
