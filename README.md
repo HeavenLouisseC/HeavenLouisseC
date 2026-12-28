@@ -31,7 +31,7 @@
 
 I work independently across the full arc of building software: identifying concrete problems, designing clear interfaces, and engineering functional systems that people can actually use.
 
-Rather than limiting myself to a single niche, I build across multiple domains—**transportation technology, career tools, municipal systems, artificial intelligence, developer infrastructure, personal finance, education technology, creative software, and game development**. Every project is an exercise in balancing clean engineering with purposeful design.
+Rather than limiting myself to a single niche, I build across multiple domains—**transportation technology, career tools, municipal systems, artificial intelligence, developer infrastructure, personal finance, education technology, creative software, and 3D 2D game development**. Every project is an exercise in balancing clean engineering with purposeful design.
 
 ---
 
