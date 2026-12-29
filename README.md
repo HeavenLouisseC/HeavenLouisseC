@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/HeavenLouisseC">
-    <img src="./assets/hero-banner.svg" alt="HeavenLouisseC. An Independent Software Developer" width="100%" />
+    <img src="./assets/hero-banner.svg" alt="HeavenLouisseC. An Independent Software and Game Developer" width="100%" />
   </a>
 </div>
 
